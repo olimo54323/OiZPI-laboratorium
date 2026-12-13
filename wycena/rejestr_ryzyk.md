@@ -6,7 +6,7 @@ tabelach.
 
 ## 4.1. Źródła zdarzeń i macierz oceny
 
-Zdarzenia wynikają z niepewnych założeń zapisanych przy zadaniach (2.1–2.6) oraz z obsady (3.3–3.4). Kompletność
+Zdarzenia wynikają z niepewnych założeń zapisanych przy zadaniach (2.1–2.6) oraz z niepewnych założeń planu zespołu (3.4). Kompletność
 sprawdzono z kategoriami standardowej listy ryzyk projektów informatycznych (Simplicable, 130 project risks):
 zależność od zewnętrznego API, brak kompetencji, niedostępność osoby, zależności między zadaniami, zbyt
 optymistyczny harmonogram, niejasny zakres, konflikt danych, środowisko.

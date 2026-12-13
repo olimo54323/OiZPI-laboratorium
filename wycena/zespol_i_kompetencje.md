@@ -96,6 +96,17 @@ ekranach:
 - **A** – logowanie i role (WSP5, 16 h) blokują ekrany wszystkich modułów, dlatego A wykonuje je w O1–O2 przy
   wyższej dostępności (8 h/tydz. w O1). Backend dowozu i raport HR przypadają na O2–O6.
 
+**Niepewne założenia planu zespołu** (źródło zdarzeń w rejestrze ryzyk):
+- **D** – utrzyma 18–20 h/tydz. w O1–O5, a dłuższa nieobecność nie wystąpi (R2).
+- **D** – 8 h nauki i próba RYZ1 wystarczą do samodzielnej integracji płatności (R1).
+- **C** – ekrany zbudowane na zaślepkach API (RYZ3) podłączy bez przeróbek, a 10 h rezerwy wystarczy na opóźnienia
+  API (R3).
+- **A** – wykona logowanie i role (WSP5) w O1–O2 przy 7–8 h/tydz., zanim ruszą ekrany modułów (R4).
+- **E** – szkolenie i jedna próba odtworzenia bazy wystarczą przed wdrożeniem (R7).
+- **Zespół** – poza przerwą świąteczną nikt nie ma dłuższych nieobecności, a rezerwa 41 h pokrywa drobne opóźnienia
+  (R2, R4).
+- **Wykonawca zewnętrzny** – po umowie ramowej (RYZ6) będzie dostępny od O5 i wykona HR6 na podstawie makiet (R3).
+
 ## 3.5. Analiza luk kompetencyjnych
 
 Każda karta opisuje jedną lukę: zadanie i rolę, wymaganą kompetencję, obecny poziom osoby, czas nauki wobec
